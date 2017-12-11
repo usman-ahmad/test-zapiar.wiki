@@ -2,9 +2,9 @@
 
 Donorbox - Zapier Integration involve three steps:
 
-* Creating API key on Donorbox (for Authentication of Zaps of Organizations)
-* Creating a Zapier App for Donorbox (This app will expose Donorbox API to zapier)
-* Creating a Zap (A Zap will utilize Donorbox Zapier app and do some action on an external application, like slack or gmail, etc.)
+* [Creating API key on Donorbox](#create-your-api-key-on-donorbox) (for Authentication of Zaps of Organizations)
+* [Creating a Zapier App for Donorbox](#create-a-zapier-app-for-donorbox) (This app will expose Donorbox API to zapier)
+* [Creating a Zap](#create-a-donorbox-to-slack-zap) (A Zap will utilize Donorbox Zapier app and do some action on an external application, like slack or gmail, etc.)
 
 ## Create your API key on Donorbox
 
