@@ -25,8 +25,8 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
     [[images/zapier/dbox_zap_04_zapier_app.png]]
 
 2. Setup Authentication for the Zapier App
-    [[images/zapier/dbox_zap_05_zapier_auth.png]]
     1. In **Authentication** section click **Get Started**.
+    [[images/zapier/dbox_zap_05_zapier_auth.png]]
     2. Choose **Basic Auth** in **Choose Authentication Scheme** Step.
     3. In **Create Auth Fields** just click **Next**.
     4. In **Map Fields to Request Parameters** click **Save** to finish Authentication setup.
