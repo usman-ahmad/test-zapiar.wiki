@@ -1,6 +1,6 @@
 # Donorbox - Zapier Integration
 
-## Donorbox - Zapier Integration involve three steps:
+Donorbox - Zapier Integration involve three steps:
 * Creating API key on Donorbox (for Authentication of Zaps of Organizations)
 * Creating a Zapier App for Donorbox (This app will expose Donorbox API to zapier)
 * Creating a Zap (A Zap will utilize Donorbox Zapier app and do some action on an external application, like slack or gmail, etc.)
@@ -14,14 +14,14 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
  
 ## Create a Zapier App for Donorbox
 1. Create new Zapier App
-		1.1  Login / Sign Up for Zapier.
-		1.2  Go to zapier.com/developer/builder/ and click Create a Web Builder App.
+  1.1  Login / Sign Up for Zapier.
+  1.2  Go to zapier.com/developer/builder/ and click Create a Web Builder App.
 
-		[[images/zapiar/donorbox_zapier_0_create_app.png]]
+  [[images/zapiar/donorbox_zapier_0_create_app.png]]
 
-		1.3 Set Title and Description and click create. These Title and Description will appear when people will explore the app in Zapier platform.
+  1.3 Set Title and Description and click create. These Title and Description will appear when people will explore the app in Zapier platform.
 
-		[[images/zapiar/donorbox_zapier_1_create_app.png]]
+  [[images/zapiar/donorbox_zapier_1_create_app.png]]
 
 2. Setup Authentication for the Zapier App
 	2.1  In Authentication section click Get Started.
