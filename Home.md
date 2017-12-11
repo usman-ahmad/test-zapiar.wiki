@@ -7,7 +7,7 @@ Donorbox - Zapier Integration involve three steps:
 
 ## Create your API key on Donorbox
 
-An API key will be used to authenticate an Organization’s Zap with Donorbox Zapier App. In order to generate an API key, click Account in main navigation, then click API Key in the left navigation and click Set new api key. Copy the generated API key to some place safe as this key will only be shown once for security reasons.
+An API key will be used to authenticate an Organization’s Zap with Donorbox Zapier App. In order to generate an API key, click **Account** in main navigation, then click **API Key** in the left navigation and click **Set new api key**. Copy the generated API key to some place safe as this key will only be shown once for security reasons.
 
 [[images/zapiar/donorbox_zapier_21_make_a_zap.png]]
 [[images/zapiar/donorbox_zapier_22_make_a_zap.png]]
@@ -15,32 +15,32 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
 ## Create a Zapier App for Donorbox
 1. Create new Zapier App
     1. Login / Sign Up for Zapier.
-    2. Go to zapier.com/developer/builder/ and click Create a Web Builder App.
+    2. Go to [zapier.com/developer/builder/](zapier.com/developer/builder/) and click **Create a Web Builder App**.
 
     [[images/zapiar/donorbox_zapier_0_create_app.png]]
 
-    3. Set Title and Description and click create. These Title and Description will appear when people will explore the app in Zapier platform.
+    3. Set **Title** and **Description** and click **create**. These Title and Description will appear when people will explore the app in Zapier platform.
 
     [[images/zapiar/donorbox_zapier_1_create_app.png]]
 
 2. Setup Authentication for the Zapier App
     [[images/zapiar/donorbox_zapiera_35_auth.png]]
-    1. In Authentication section click Get Started.
-    2. Choose Basic Auth in Choose Authentication Scheme Step.
-    3. In Create Auth Fields just click Next.
-    4. In Map Fields to Request Parameters click Save to finish Authentication setup.
+    1. In **Authentication** section click **Get Started**.
+    2. Choose **Basic Auth** in **Choose Authentication Scheme** Step.
+    3. In **Create Auth Fields** just click **Next**.
+    4. In **Map Fields to Request Parameters** click **Save** to finish Authentication setup.
 
 3. Add Ping Trigger 
 Ping is the trigger Zapier will use to verify the authentication credentials of Organization’s Zap when they first attempt to access the API through Zapier.
 
-    1. In Triggers section click Add Your First Trigger.
-    2. In Name and Description step, fill Name and Key with ping and make Important to be unchecked and Hide to be checked and click Next.
+    1. In **Triggers** section click **Add Your First Trigger**.
+    2. In **Name and Description** step, fill **Name** and **Key** with **ping** and make **Important** to be **unchecked** and **Hide** to be **checked** and click **Next**.
 	
     [[images/zapiar/donorbox_zapier_7_add_trigger.png]]
 	
-    3. In Trigger Fields step just click Next.
-    4. In Where Data Comes From step set Data Source as Polling and Polling: URL as HOSTNAME/api/v1/ping (e.g. https://stag1.dboxm.com/api/v1/ping) and click Save & Next.
-    5. In Sample Result step just click Save and your Ping Trigger is set up.
+    3. In **Trigger Fields** step just click **Next**.
+    4. In **Where Data Comes From** step set **Data Source** as **Polling** and **Polling**: **URL** as **HOSTNAME/api/v1/ping** (e.g. [https://stag1.dboxm.com/api/v1/ping](https://stag1.dboxm.com/api/v1/ping)) and click **Save & Next**.
+    5. In **Sample Result** step just click **Save** and your Ping Trigger is set up.
 
 4. Setup Hooks Subscription in Trigger Settings 
     1. In Triggers section click Manage Trigger Settings.
@@ -99,7 +99,9 @@ A Zap consist of two parts, a Trigger App which will be our Zapier App (Donorbox
       [[images/zapiar/donorbox_zapiera_37_slack_1.png]]	
 	
       6. In Test this Step step, preview the Test Channel Message click Send Test To Slack to send the test message.
-      [[images/zapiar/donorbox_zapiera_38_slack_1.png]]
+
+      [[images/zapiar/donorbox_zapiera_38_slack_1.png]]********
+
       7. Click Finish to to finish configuring the Action App.
 
 3. Name your Zap and Turn your Zap On to make it Live.
