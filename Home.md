@@ -68,17 +68,17 @@ Ping is the trigger Zapier will use to verify the authentication credentials of 
 ## Create a Donorbox to Slack Zap
 A Zap consist of two parts, a Trigger App which will be our Zapier App (Donorbox app exposing triggers from Donorbox API) that we just created and an Action App (like Slack, Salesforce, Mailchimp, etc) which will perform some action on their platform while utilizing the data from the Trigger App. To create a Zap click Make a Zap on the top.
 
-[[images/zapiar/]]
+[[images/zapiar/donorbox_zapier_17_make_a_zap.png]]
 
 1. Configure the Trigger App - Donorbox
      1. In Choose App step, search and select the app you just created, i.e. Donorbox.
 	
-     [[images/zapiar/]]
+     [[images/zapiar/donorbox_zapier_18_make_a_zap.png]]
 	
      2. In Choose Trigger step, select the Donations Trigger and click Save + Continue.
      3. In Choose Account step, click Connect an Account to open authentication popup asking, Allow Zapier to access your Donorbox Account?
 	
-     [[images/zapiar/]]
+     [[images/zapiar/donorbox_zapier_23_make_a_zap.png]]
 	
      4. In this Connect an Account popup, authenticate with Organization’s Login Email as Username and API Key as Password and click Yes, Continue.
 
@@ -86,7 +86,7 @@ A Zap consist of two parts, a Trigger App which will be our Zapier App (Donorbox
       6. In Test this Step step, click Fetch & Continue to fetch data from API.
       7. Click view your donation to view the data fetched from API.
 	
-       [[images/zapiar/]]
+      [[images/zapiar/donorbox_zapier_36_test.png]]
 
       8. Click Re-test Donorbox to get another donation to fetch another donation from API and when done click Continue to finish configuring the Trigger App.
 2. Configure the Action App - Slack
@@ -96,16 +96,17 @@ A Zap consist of two parts, a Trigger App which will be our Zapier App (Donorbox
       4. Once connected in Choose Account step, click Test to verify the connected account, and when done click Save + Continue.
       5. In Edit Template step, click fill up the form to setup Slack Channel Message. In Message Text and in some other fields there is a Plus Icon to the Right of text field to add dynamic content with data fetched from the Trigger App connected to the Donorbox API. Once the form is filled click Continue.
   
-      [[images/zapiar/]]	
+      [[images/zapiar/donorbox_zapiera_37_slack_1.png]]	
 	
       6. In Test this Step step, preview the Test Channel Message click Send Test To Slack to send the test message.
+      [[images/zapiar/donorbox_zapiera_38_slack_1.png]]
       7. Click Finish to to finish configuring the Action App.
 
 3. Name your Zap and Turn your Zap On to make it Live.
 Whenever the Zap is turned On there is a New RestHook created on the Donorbox platform and whenever the Zap is turned Off the coresponding RestHook’s in made inactive.
 
-[[images/zapiar/]]
+[[images/zapiar/donorbox_zapiera_39_slack_1.png]]
 
 4. At Last make a donation on Donorbox and verify the Zapier and Zap in Action, i.e. see its data being passed to the Action App(in this case slack).
 
-[[images/zapiar/]]
+[[images/zapiar/donorbox_zapiera_40_slack_1.png]]
