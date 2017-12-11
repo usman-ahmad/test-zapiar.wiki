@@ -6,6 +6,30 @@ Donorbox - Zapier Integration involve three steps:
 * [Creating a Zapier App for Donorbox](#create-a-zapier-app-for-donorbox) (This app will expose Donorbox API to zapier)
 * [Creating a Zap](#create-a-donorbox-to-slack-zap) (A Zap will utilize Donorbox Zapier app and do some action on an external application, like slack or gmail, etc.)
 
+## Summary
+
+Zapier Integration consist in:
+
+* A Zapier DonorBox-side application
+* Orgs Zap 'clients' to be notified
+
+### Zapier application 
+Is a donorbox-side set of configurations to tell Zapier how to authenticate and fetch data from our API.
+
+### Zap subscriptions
+The Org chooses events to receive notifications. When a Zap is activated, Zapier will post a `/hooks` to send us Zap data, including a Target URL to send notifications.
+
+### How does it work?
+
+When one of these events occur:
+* A Form is saved
+* Payment is confirmed of refunded
+* A donor is saved
+
+DonorBox will notify Zapier through applicable Zap Target URLs.
+
+***
+
 ## Create your API key on Donorbox
 
 An API key will be used to authenticate an Organization’s Zap with Donorbox Zapier App. In order to generate an API key, click **Account** in main navigation, then click **API Key** in the left navigation and click **Set new api key**. 
@@ -15,7 +39,9 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
 **Copy the generated API key** to some place safe as this key will only be **shown once for security** reasons.
 
 <img src="images/zapier/dbox_zap_02_api_key.png" width="600">
- 
+
+***
+
 ## Create a Zapier App for Donorbox
 1. Create new Zapier App
     1. Login / Sign Up for Zapier.
@@ -78,6 +104,8 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
     <img src="images/zapier/dbox_zap_11_zapier_donation.png" width="600">
 
     5. In **Sample Result** step just click **Save** and your Donations Trigger is set up.
+
+***
 
 ## Create a Donorbox to Slack Zap
 
