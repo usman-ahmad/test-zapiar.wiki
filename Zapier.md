@@ -18,7 +18,7 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
 1. Create new Zapier App
     1. Login / Sign Up for Zapier.
     2. Go to [zapier.com/developer/builder/](zapier.com/developer/builder/) and click **Create a Web Builder App**.
-    <img src="images/zapier/dbox_zap_03_zapier_app.png" width="600">
+    <img src="images/zapier/dbox_zap_03_zapier_app.png">
     3. Set **Title** and **Description** and click **create**. These Title and Description will appear when people will explore the app in Zapier platform.
     <img src="images/zapier/dbox_zap_04_zapier_app.png" width="600">
 
