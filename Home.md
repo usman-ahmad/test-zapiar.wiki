@@ -14,20 +14,21 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
  
 ## Create a Zapier App for Donorbox
 1. Create new Zapier App
-  1.1  Login / Sign Up for Zapier.
-  1.2  Go to zapier.com/developer/builder/ and click Create a Web Builder App.
+    1. Login / Sign Up for Zapier.
+    2. Go to zapier.com/developer/builder/ and click Create a Web Builder App.
 
-  [[images/zapiar/donorbox_zapier_0_create_app.png]]
+    [[images/zapiar/donorbox_zapier_0_create_app.png]]
 
-  1.3 Set Title and Description and click create. These Title and Description will appear when people will explore the app in Zapier platform.
+    3. Set Title and Description and click create. These Title and Description will appear when people will explore the app in Zapier platform.
 
-  [[images/zapiar/donorbox_zapier_1_create_app.png]]
+    [[images/zapiar/donorbox_zapier_1_create_app.png]]
 
 2. Setup Authentication for the Zapier App
-	2.1  In Authentication section click Get Started.
-	2.2  Choose Basic Auth in Choose Authentication Scheme Step.
-	2.3  In Create Auth Fields just click Next.
-	2.4  In Map Fields to Request Parameters click Save to finish Authentication setup.
+    [[images/zapiar/donorbox_zapier_1_create_app.png]]
+    1. In Authentication section click Get Started.
+    2. Choose Basic Auth1.  in Choose Authentication Scheme Step.
+    3. In Create Auth Fields just click Next.
+    4. In Map Fields to Request Parameters click Save to finish Authentication setup.
 
 3. Add Ping Trigger 
 Ping is the trigger Zapier will use to verify the authentication credentials of Organization’s Zap when they first attempt to access the API through Zapier.
