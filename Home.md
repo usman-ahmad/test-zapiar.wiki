@@ -24,7 +24,7 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
     [[images/zapiar/donorbox_zapier_1_create_app.png]]
 
 2. Setup Authentication for the Zapier App
-    [[images/zapiar/.png]]
+    [[images/zapiar/donorbox_zapiera_35_auth.png]]
     1. In Authentication section click Get Started.
     2. Choose Basic Auth in Choose Authentication Scheme Step.
     3. In Create Auth Fields just click Next.
@@ -45,7 +45,7 @@ Ping is the trigger Zapier will use to verify the authentication credentials of 
 4. Setup Hooks Subscription in Trigger Settings 
     1. In Triggers section click Manage Trigger Settings.
 	
-    [[images/zapiar/donorbox_zapier_7_add_trigger..png]]
+    [[images/zapiar/donorbox_zapier_11_manage_trigger.png]]
 	
     2. Set both REST Hook Subscribe URL and REST Hook Unsubscribe URL as HOSTNAME/api/v1/hooks (e.g. https://stag1.dboxm.com/api/v1/hooks) 
 	and Ping as the Test trigger and click Save.
@@ -56,12 +56,12 @@ Ping is the trigger Zapier will use to verify the authentication credentials of 
     1. In Triggers section click Add New Trigger.
     2. In Name and Description step, fill Name with donations, Key with donation, fill description text and mark Important checkbox to be checked and Hide to be unchecked and click Next.
 
-    [[images/zapiar/]]
+    [[images/zapiar/donorbox_zapier_13_add_donation_trigger.png]]
 
      3. In Trigger Fields step just click Next.
      4. In Where Data Comes From step set Data Source as REST Hooks, Polling: URL as HOSTNAME/api/v1/donations (e.g. https://stag1.dboxm.com/api/v1/donations), Webhook: Event Name as donation and click Save & Next.
 		
-      [[images/zapiar/]]
+      [[images/zapiar/donorbox_zapier_15_add_donation_trigger.png]]
 		
      5. In Sample Result step just click Save and your Donations Trigger is set up.
 
