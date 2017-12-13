@@ -58,7 +58,6 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
 
 ```
     Org.find_by(email: 'ua@teknuk.com')
-    puts o.api_enabled
 ```
 
 <img src="images/zapier/dbox_zap_00_api_key.png" width="600">
