@@ -36,7 +36,9 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
 
 1. **SSH** into the relevant server (i.e. dboxm in our case) using **cx** as 
 
-    `cx ssh -s 'DBoxM' -e staging web`
+```
+    cx ssh -s 'DBoxM' -e staging web
+```
 
 2. Go to donorbox **project directory** and run **rails console** as
 
@@ -61,7 +63,7 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
 
 <img src="images/zapier/dbox_zap_00_api_key.png" width="600">
 
-In order to generate an API key, click **Account in top navigation**, then click **API Key in left navigation** and click **Set new api key**. 
+Now **Login** on the relevant server's **Web App**. In order to generate an API key, click **Account in top navigation**, then click **API Key in left navigation** and click **Set new api key**. 
 
 <img src="images/zapier/dbox_zap_01_api_key.png" width="600">
 
