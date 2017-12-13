@@ -135,6 +135,14 @@ In order to generate an API key, click **Account in top navigation**, then click
 
     5. In **Sample Result** step just click **Save** and your Donations Trigger is set up.
 
+6. End Points, Could be used to make more triggers as done in the previous step (i.e. 5. Add Donations Trigger)
+
+    Currently the API has 3 end points:
+
+    * For Donations **/donations**: **HOSTNAME/api/v1/donations** (e.g. <nowiki>https://dboxm.com/api/v1/donations<nowiki>)
+    * For Campaigns **/campaigns**: **HOSTNAME/api/v1/campaigns** (e.g. <nowiki>https://dboxm.com/api/v1/campaigns<nowiki>)
+    * For Donors **/donors**: **HOSTNAME/api/v1/donors** (e.g. <nowiki>https://dboxm.com/api/v1/donors<nowiki>)
+
 ***
 
 ## Create a Donorbox to Slack Zap
