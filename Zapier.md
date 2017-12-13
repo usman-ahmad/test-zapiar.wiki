@@ -77,7 +77,7 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
 
   
     3. In **Trigger Fields** step just click **Next**.
-    4. In **Where Data Comes From** step set **Data Source** as **Polling** and **Polling**: **URL** as **HOSTNAME/api/v1/ping** (e.g. [https://stag1.dboxm.com/api/v1/ping](https://stag1.dboxm.com/api/v1/ping)) and click **Save & Next**.
+    4. In **Where Data Comes From** step set **Data Source** as **Polling** and **Polling**: **URL** as **HOSTNAME/api/v1/ping** (e.g. https://stag1.dboxm.com/api/v1/ping) and click **Save & Next**.
     5. In **Sample Result** step just click **Save** and your Ping Trigger is set up.
 
 4. Setup Hooks Subscription in Trigger Settings 
@@ -87,7 +87,7 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
     <img src="images/zapier/dbox_zap_08_zapier_manage.png" width="600">
 
   
-    2. Set both **REST Hook Subscribe URL** and **REST Hook Unsubscribe URL** as **HOSTNAME/api/v1/hooks** (e.g. [https://stag1.dboxm.com/api/v1/hooks](https://stag1.dboxm.com/api/v1/hooks)) and **Ping** as the **Test trigger** and click **Save**.
+    2. Set both **REST Hook Subscribe URL** and **REST Hook Unsubscribe URL** as **HOSTNAME/api/v1/hooks** (e.g. https://stag1.dboxm.com/api/v1/hooks) and **Ping** as the **Test trigger** and click **Save**.
   
 
     <img src="images/zapier/dbox_zap_09_zapier_manage.png" width="600">
@@ -99,7 +99,7 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
     <img src="images/zapier/dbox_zap_10_zapier_donation.png" width="600">
 
     3. In **Trigger Fields** step just click **Next**.
-    4. In **Where Data Comes From** step set **Data Source** as **REST Hooks**, **Polling**: **URL** as H**OSTNAME/api/v1/donations** (e.g. [https://stag1.dboxm.com/api/v1/donations](https://stag1.dboxm.com/api/v1/donations)), **Webhook**: **Event Name** as **donation** and click **Save & Next**.
+    4. In **Where Data Comes From** step set **Data Source** as **REST Hooks**, **Polling**: **URL** as H**OSTNAME/api/v1/donations** (e.g. https://stag1.dboxm.com/api/v1/donations), **Webhook**: **Event Name** as **donation** and click **Save & Next**.
 
     <img src="images/zapier/dbox_zap_11_zapier_donation.png" width="600">
 
