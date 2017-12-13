@@ -63,7 +63,9 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
 
 <img src="images/zapier/dbox_zap_00_api_key.png" width="600">
 
-Now **Login** on the relevant server's **Web App**. In order to generate an API key, click **Account in top navigation**, then click **API Key in left navigation** and click **Set new api key**. 
+Now **exit** the console session and **Login** on the relevant server's **Web App**. 
+
+In order to generate an API key, click **Account in top navigation**, then click **API Key in left navigation** and click **Set new api key**. 
 
 <img src="images/zapier/dbox_zap_01_api_key.png" width="600">
 
