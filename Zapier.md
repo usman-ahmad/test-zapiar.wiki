@@ -32,7 +32,27 @@ DonorBox will notify Zapier through applicable Zap Target URLs.
 
 ## Create your API key on Donorbox
 
-An API key will be used to authenticate an Organization’s Zap with Donorbox Zapier App. In order to generate an API key, click **Account** in main navigation, then click **API Key** in the left navigation and click **Set new api key**. 
+An API key will be used to authenticate an Organization’s Zap with Donorbox Zapier App. By default the API Key feature is disabled for all orginazations. In order to enable API Key feature for any organization do the following steps ...
+
+1. **SSH** into the relevant server (i.e. dboxm in our case) using **cx** as 
+
+    `cx ssh -s 'DBoxM' -e staging web`.
+
+2. Go to donorbox **project directory** and run **rails console** as
+    `cd $STACK_PATH`
+    `bundle exec rails console`
+
+3. Find the **relevant Org** and set it's **api_enabled to true** as
+    `o = Org.find_by(email: 'ua@teknuk.com')`
+    `o.update(api_enabled: true)`
+
+4. **Confirm** the api_enabled flag **by reloading** the record as
+    `Org.find_by(email: 'ua@teknuk.com')`
+    `puts o.api_enabled`
+
+<img src="images/zapier/dbox_zap_00_api_key.png" width="600">
+
+In order to generate an API key, click **Account in top navigation**, then click **API Key in left navigation** and click **Set new api key**. 
 
 <img src="images/zapier/dbox_zap_01_api_key.png" width="600">
 
@@ -61,7 +81,7 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
     2. Choose **Basic Auth** in **Choose Authentication Scheme** Step.
     3. In **Create Auth Fields** just click **Next**.
     4. In **Map Fields to Request Parameters** click **Save** to finish Authentication setup.
-    5. Result will be as shown below
+    5. **Result** will be as shown below
 
     <img src="images/zapier/dbox_zap_06_zapier_auth.png" width="600">
 
@@ -75,7 +95,10 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
     <img src="images/zapier/dbox_zap_07_zapier_ping.png" width="600">
 
     3. In **Trigger Fields** step just click **Next**.
-    4. In **Where Data Comes From** step set **Data Source** as **Polling** and **Polling**: **URL** as **HOSTNAME/api/v1/ping** (e.g. <nowiki>https://dboxm.com/api/v1/ping</nowiki>) and click **Save & Next**.
+    4. In **Where Data Comes From** step set **Data Source** as **Polling** and **Polling: URL** as **HOSTNAME/api/v1/ping** (e.g. <nowiki>https://dboxm.com/api/v1/ping</nowiki>) and click **Save & Next**.
+
+    <img src="images/zapier/dbox_zap_08_zapier_ping.png" width="600">
+
     5. In **Sample Result** step just click **Save** and your Ping Trigger is set up.
 
 4. Setup Hooks Subscription in Trigger Settings 
@@ -94,7 +117,7 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
     <img src="images/zapier/dbox_zap_10_zapier_donation.png" width="600">
 
     3. In **Trigger Fields** step just click **Next**.
-    4. In **Where Data Comes From** step set **Data Source** as **REST Hooks**, **Polling**: **URL** as H**OSTNAME/api/v1/donations** (e.g. <nowiki>https://dboxm.com/api/v1/donations</nowiki>), **Webhook**: **Event Name** as **donation** and click **Save & Next**.
+    4. In **Where Data Comes From** step set **Data Source** as **REST Hooks**, **Polling: URL** as **HOSTNAME/api/v1/donations** (e.g. <nowiki>https://dboxm.com/api/v1/donations</nowiki>), **Webhook: Event Name** as **donation** and click **Save & Next**.
 
     <img src="images/zapier/dbox_zap_11_zapier_donation.png" width="600">
 
@@ -118,7 +141,7 @@ A Zap consist of two parts, a Trigger App which will be our Zapier App (Donorbox
 
     <img src="images/zapier/dbox_zap_14_zap_trigger.png" width="600">
 
-    4. In this **Connect an Account** popup, authenticate with Organization’s Login **Email as Username** and **API Key as Password** and click **Yes, Continue**.
+    4. In this **Connect an Account** popup, authenticate with **Organization’s Login Email** (i.e. Org#email) as **Username** and **API Key as Password** and click **Yes, Continue**.
 
     5. Once connected in **Choose Account** step, click **Test** to verify the connected account, select the **Donations Trigger** and when done click **Save + Continue**.
     6. In **Test this Step** step, click **Fetch & Continue** to fetch data from API.
