@@ -40,18 +40,24 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
 
 2. Go to donorbox **project directory** and run **rails console** as
 
-    `cd $STACK_PATH`
-    `bundle exec rails console`
+```
+    cd $STACK_PATH
+    bundle exec rails console
+```
 
 3. Find the **relevant Org** and set it's **api_enabled to true** as
 
-    `o = Org.find_by(email: 'ua@teknuk.com')`
-    `o.update(api_enabled: true)`
+```
+    o = Org.find_by(email: 'ua@teknuk.com')
+    o.update(api_enabled: true)
+```
 
 4. **Confirm** the api_enabled flag **by reloading** the record as
 
-    `Org.find_by(email: 'ua@teknuk.com')`
-    `puts o.api_enabled`
+```
+    Org.find_by(email: 'ua@teknuk.com')
+    puts o.api_enabled
+```
 
 <img src="images/zapier/dbox_zap_00_api_key.png" width="600">
 
