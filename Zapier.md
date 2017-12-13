@@ -36,17 +36,20 @@ An API key will be used to authenticate an Organization’s Zap with Donorbox Za
 
 1. **SSH** into the relevant server (i.e. dboxm in our case) using **cx** as 
 
-    `cx ssh -s 'DBoxM' -e staging web`.
+    `cx ssh -s 'DBoxM' -e staging web`
 
 2. Go to donorbox **project directory** and run **rails console** as
+
     `cd $STACK_PATH`
     `bundle exec rails console`
 
 3. Find the **relevant Org** and set it's **api_enabled to true** as
+
     `o = Org.find_by(email: 'ua@teknuk.com')`
     `o.update(api_enabled: true)`
 
 4. **Confirm** the api_enabled flag **by reloading** the record as
+
     `Org.find_by(email: 'ua@teknuk.com')`
     `puts o.api_enabled`
 
