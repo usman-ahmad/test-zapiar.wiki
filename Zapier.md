@@ -77,7 +77,7 @@ In order to generate an API key, click **Account in top navigation**, then click
 ## Create a Zapier App for Donorbox
 1. Create new Zapier App
     1. Login / Sign Up for Zapier.
-    2. Go to [zapier.com/developer/builder/](zapier.com/developer/builder/) and click **Create a Web Builder App**.
+    2. Go to [zapier.com/developer/builder/](https://zapier.com/developer/builder/) and click **Create a Web Builder App**.
 
     <img src="images/zapier/dbox_zap_04_zapier_app.png">
 
